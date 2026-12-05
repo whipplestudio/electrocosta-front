@@ -187,7 +187,7 @@ function CuentasPagarPageContent() {
       const params: any = {
         page: currentPage,
         limit: currentLimit,
-        sortBy: 'createdAt',
+        sortBy: 'dueDate',
         order: 'desc',
         ...filterDto,
       }
